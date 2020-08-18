@@ -6,3 +6,4 @@ Date:
 - Mainak Jas (anything related to hnn-core)
 - Blake Caldwell
 - Stephanie Jones
+- Ryan Thorpe
