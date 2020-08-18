@@ -7,3 +7,4 @@ Date:
 - Blake Caldwell
 - Stephanie Jones
 - Ryan Thorpe
+- Nick Tolley
