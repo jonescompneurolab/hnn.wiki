@@ -10,6 +10,7 @@ Please refer to issues on the coding sprint
 - Stephanie Jones: hnn_core issues #148, #135, #118 ; hnn issues #190, #111
 - Ryan Thorpe
 - Nick Tolley
+- Carmen Kohl: hnn_core_issues #149 (#148)
 
 
 # Other things participants would like to review during the sprint
