@@ -3,6 +3,10 @@ Date: Sept 11, 2020
 Location: Zoom  
 Discord chat: https://discord.gg/YWqBuf7  
 
+# Before the hackathon
+* Have a developer installation ready [[instructions for hnn_core]](https://github.com/jonescompneurolab/hnn-core/blob/master/CONTRIBUTING.rst)
+* Install an IDE: e.g., VS Code, Atom, or Sublime Text
+
 # People participating & issues they are interested in working on
 
 Please refer to issues on the coding sprint 
@@ -12,6 +16,5 @@ Please refer to issues on the coding sprint
 - Ryan Thorpe
 - Nick Tolley
 - Carmen Kohl: hnn_core_issues #149 (#148)
-
 
 # Other things participants would like to review during the sprint
