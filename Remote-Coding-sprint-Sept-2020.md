@@ -1,6 +1,7 @@
 Time: 3-6pm
 Date: Sept 11, 2020
 Location: Zoom
+Discord chat: https://discord.gg/YWqBuf7
 
 # People participating & issues they are interested in working on
 
