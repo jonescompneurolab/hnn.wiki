@@ -16,5 +16,6 @@ Please refer to issues on the coding sprint
 - Ryan Thorpe
 - Nick Tolley
 - Carmen Kohl: hnn_core_issues #149 (#148)
+- Samika Kanekar: hnn_core #111, #148
 
 # Other things participants would like to review during the sprint
