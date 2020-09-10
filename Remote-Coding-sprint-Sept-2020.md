@@ -14,7 +14,7 @@ Please refer to issues on the coding sprint
 - Blake Caldwell
 - Stephanie Jones: hnn_core issues #148, #135, #118 ; hnn issues #190, #111
 - Ryan Thorpe
-- Nick Tolley
+- Nick Tolley: hnn-core issues #159 #121 #118 #70
 - Carmen Kohl: hnn_core_issues #149 (#148)
 - Samika Kanekar: hnn_core #111, #148
 
