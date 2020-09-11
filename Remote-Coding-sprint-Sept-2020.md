@@ -17,5 +17,6 @@ Please refer to issues on the coding sprint
 - Nick Tolley: hnn-core issues #159 #121 #118 #70
 - Carmen Kohl: hnn_core_issues #149 (#148)
 - Samika Kanekar: hnn_core #111, #148
+- Christopher Bailey (cjayb): #104 and related refactoring
 
 # Other things participants would like to review during the sprint
