@@ -1,5 +1,5 @@
-Time: 3-6pm   
-Date: Sept 11, 2020  
+Time: 9am-1pm   
+Date: Sept 14, 2020  
 Location: Zoom  
 Discord chat: https://discord.gg/YWqBuf7  
 
