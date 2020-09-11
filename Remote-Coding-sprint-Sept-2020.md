@@ -18,5 +18,14 @@ Please refer to issues on the coding sprint
 - Carmen Kohl: hnn_core_issues #149 (#148)
 - Samika Kanekar: hnn_core #111, #148
 - Christopher Bailey (cjayb): #104 and related refactoring
+- Savador Dura-Bernal
+- Joao Moreira 
+- Joe Graham
+- Mohamed Sherif 
+- Kaisu Lankinen
+- Sam Neymotin ? 
+- Dylan Daniels
+
+
 
 # Other things participants would like to review during the sprint
