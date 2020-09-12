@@ -11,7 +11,7 @@ Discord chat: https://discord.gg/YWqBuf7
 
 Please refer to issues on the coding sprint 
 - Mainak Jas (anything related to hnn-core)
-- Blake Caldwell
+- Blake Caldwell 148, 118; hnn issue #175
 - Stephanie Jones: hnn_core issues #148, #135, #118 ; hnn issues #190, #111
 - Ryan Thorpe: hnn_core issues #104, #138, #169
 - Nick Tolley: hnn-core issues #159 #121 #118 #70
