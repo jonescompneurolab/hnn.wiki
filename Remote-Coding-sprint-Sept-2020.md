@@ -22,7 +22,7 @@ Please refer to issues on the coding sprint
 - Joao Moreira 
 - Joe Graham
 - Mohamed Sherif 
-- Kaisu Lankinen
+- Kaisu Lankinen hnn_core_issue #149
 - Sam Neymotin ? 
 - Dylan Daniels
 
